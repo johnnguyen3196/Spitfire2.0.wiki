@@ -8,7 +8,7 @@ Want to add your own enemy into the game? This page will show you how to do it!
 
 ![](https://github.com/johnnguyen3196/Spitfire2.0/blob/master/Screenshots/TutorialPictures/Tutorial1.png)
 
-2. Add your enemy sprite to the Sprites folder, and drag and drop onto the GameObject from Step 1. 
+2. Add your enemy sprite to the Sprites folder, and drag and drop onto the GameObject from Step 1. (If you can't drag and drop your sprite into the GameObject, check your sprite in the Inspector tab. Make sure your texture type is "Sprite" and apply these changes).
 
 *** **IMPORTANT** Click on your Sprite in the hierarchy and on the Inspector, click on Add Component. Add the DestroyPrefabOnExit.cs script. (Add this script to the GameObject with the SpriteRenderer)**IMPORTANT** ***
 
@@ -18,7 +18,7 @@ Want to add your own enemy into the game? This page will show you how to do it!
 
 ![](https://github.com/johnnguyen3196/Spitfire2.0/blob/master/Screenshots/TutorialPictures/Tutorial3.png)
 
-4. Delete the GameObject from the file hierarchy. Open the object you dragged into the Prefab folder. For both the object(Prefab) and sprite, right-click on the Transform and click Reset.
+4. Delete the GameObject from the file hierarchy. Open the object you dragged into the Prefab folder. Under the name of your prefab, change the tag to "Enemy".
 
 Add three components to the Prefab
 
@@ -37,7 +37,7 @@ Add three components to the Prefab
 ![](https://github.com/johnnguyen3196/Spitfire2.0/blob/master/Screenshots/TutorialPictures/Tutorial4.png)
 
 ### Animating the EnemyDamageAnimation
-5. Click on the Animation tab towards the bottom of the screen. Click on Add Property.
+5. Open Window -> Animation -> Animation. Click on Add Property.
 
 Navigate: "Your Sprite Name" -> Sprite Renderer -> Color
 
@@ -169,3 +169,7 @@ In my case, I am spawning 3 of my enemies at the same time.
 4. Q: My enemy isn't spawning.
 
     A: Check Step 14 - 16
+
+5. Q: My enemy isn't taking damage and missiles are not tracking it.
+    A: Remember to set the tag of your prefab object to enemy.
+
