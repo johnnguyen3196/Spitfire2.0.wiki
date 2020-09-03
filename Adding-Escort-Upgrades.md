@@ -8,7 +8,7 @@ Escorts are a weapon upgrade that fly around the player and help deal damage.
 
 ## Creating a Prefab
 
-1. Open a any Level scene. On the file hierarchy on the left, right-click and Create Empty.
+1. Open any Level scene. On the file hierarchy on the left, right-click and Create Empty.
 ![alt text](https://github.com/johnnguyen3196/Spitfire2.0/blob/master/Screenshots/TutorialPictures/EscortTutorial/EscortTutorial1.png)
 
 2. Rename the new GameObject to your escort name. (**IMPORTANT** This name will be referenced multiple times in this tutorial, REMEMBER it!). Then, drag and drop a png or jpeg image of your escort sprite into the Sprite folder. (Change the Texture Type to Sprite if necessary). Finally, drag and drop your sprite onto your GameObject.
