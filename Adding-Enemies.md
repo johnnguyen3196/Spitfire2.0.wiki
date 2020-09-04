@@ -142,8 +142,6 @@ Set these values:
 
 14. Exit the prefab editor and open up the Level you want to spawn your enemy in. Click on Game in the file hierarchy on the left.
 15. Add your enemy in Enemy Data. Modify the size of the array. Drag and drop your prefab from the Prefab folder into Prefab property. Input the amount of points your enemy is worth in the Cost property.
-16. Add your enemy to Single Enemies. This will spawn your enemy. Modify the size of the array. Add the index of your enemy from Enemy Data to this array. In my case, my enemy is in the 9th index of Enemy Data, so I add "9" to Single Enemies.
-![](https://github.com/johnnguyen3196/Spitfire2.0/blob/master/Screenshots/TutorialPictures/Tutorial11.png)
 
 **OPTIONAL**
 16. Spawn your enemy in a group. Open Enemy Squadron and add an element. Add an array in Planes and add the index of your enemy. Check staggered if you want to spawn your enemies consecutively.
