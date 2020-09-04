@@ -16,5 +16,5 @@
 
 ``` csharp
 // "Name" is the name of your sound from Step 4.2
-FindObjectOfType<AudioManager>().Play(Name);
+FindObjectOfType<AudioManager>().Play("Name");
 ```
