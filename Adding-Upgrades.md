@@ -39,7 +39,7 @@ public class Shotgun : PlayerAttack
 public GameObject bulletPrefab;
 ```
 
-6. Create a constructor for your upgrade.
+6. Create a constructor for your upgrade. *** **IMPORTANT** *** Check the [wiki](https://github.com/johnnguyen3196/Spitfire2.0/wiki/Upgrades) to make sure you have a unique ID for your upgrade.
 
 ``` csharp
 public Shotgun()
