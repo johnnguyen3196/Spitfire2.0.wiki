@@ -42,5 +42,5 @@
 |Sword1| 2000 |![](https://github.com/johnnguyen3196/Spitfire2.0/blob/master/Assets/Sprites/Sword.png)| A sword will rotate and deal damage to enemies on-hit. The sword also has a 50% chance to destroy enemy projectiles.| [Sword.cs](https://github.com/johnnguyen3196/Spitfire2.0/blob/master/Assets/Scripts/Weapons/Escort/Sword.cs)
 |Lancaster1| 2000 |![](https://github.com/johnnguyen3196/Spitfire2.0/blob/master/Assets/Sprites/UILancaster.png)| A bomber escort will rotate around the player and shoot bombs. The bomb will explode if the player's mouse is below the bomb projectile.|[Lancaster.cs](https://github.com/johnnguyen3196/Spitfire2.0/blob/master/Assets/Scripts/Weapons/Escort/Lancaster.cs)
 
-##Escort Tree
+## Escort Tree
 ![](https://github.com/johnnguyen3196/Spitfire2.0/blob/master/Screenshots/TutorialPictures/TechTrees/EscortTree.png)
